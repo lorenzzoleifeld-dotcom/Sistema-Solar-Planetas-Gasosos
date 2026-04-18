@@ -1,0 +1,121 @@
+body {
+    background-image: url(https://images.unsplash.com/photo-1520034475321-cbe63696469a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c3RhciUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D);
+}
+img {
+    width: 24rem;
+    border-radius: 3rem;
+}
+p {
+    color: white;
+}
+h3 {
+    color: orange;
+}
+ol li {
+    color: white;
+}
+h2 {
+    color: orange;
+}
+h1 {
+    text-align: center;
+    color: red;
+}
+nav {
+    border: 5px solid red;
+    text-align: center;
+    background: blue;
+    padding: 3rem;
+    border-radius: 20px;
+}
+nav .jupiter {
+    text-decoration: none;
+    color: orange;
+}
+nav .saturno {
+    text-decoration: none;
+    color: bisque;
+}
+nav .urano {
+    text-decoration: none;
+    color: aquamarine;
+}
+nav .netuno {
+    text-decoration: none;
+    color: rgb(112, 112, 206);
+}
+#jupiter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#saturno {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#urano {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#netuno {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.curiosidades {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+@media (max-width: 360px) {
+    img {
+        width: 10rem;
+    }
+}
+.btn, .input {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+}
+button {
+    margin-top: 0.5rem;
+    border-radius: 6px;
+    background: blue;
+    color: orange;
+    transition:  0.7s ease;
+}
+button:hover {
+    background: orange;
+    color: blue;
+}
+button:active {
+    transform: scale(0.97);
+}
+input:focus {
+    border: 5px solid orange;
+}
+input {
+    margin-top: 1rem;
+}
+img {
+    transition: transform 0.6s ease;
+}
+img:hover {
+    transform: skew(3deg);
+}
+img:active {
+    transform: skew(-3deg);
+}
+.estilos {
+    text-decoration: line-through;
+    opacity: 0.7;
+}
