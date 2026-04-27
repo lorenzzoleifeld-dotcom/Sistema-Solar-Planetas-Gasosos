@@ -1,4 +1,4 @@
-
+document.addEventListener("DOMContentLoaded", () => {
 const botao = document.querySelector(".btn");
 const entrada = document.querySelector(".input");
 const lista = document.getElementById("lista");
@@ -16,3 +16,4 @@ botao.addEventListener("click", () => {
         }
     })
     }) 
+})
